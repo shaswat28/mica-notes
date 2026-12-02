@@ -53,23 +53,23 @@
     };
     // Times use the app's timeline format (CardDateFormatter.timelineString).
     const threads = [
-      { id: "morning", title: "A quieter morning", tag: "personal", pinned: true, notes: [
-        { time: "Tuesday at 7:10 AM", text: "Walk by the river before breakfast." },
-        { time: "Tuesday at 7:42 AM", text: "Left the phone in my bag. The first hour felt **longer**, in a good way." },
-        { time: "Today at 8:03 AM", text: "Bring a notebook next time." }
+      { id: "morning", title: "Landlord call", tag: "personal", pinned: true, notes: [
+        { time: "Tuesday at 7:10 AM", text: "Called about the kitchen sink leak." },
+        { time: "Tuesday at 7:42 AM", text: "Plumber is coming **Thursday at 10 AM**." },
+        { time: "Today at 8:03 AM", text: "Clear the cabinet under the sink." }
       ] },
-      { id: "studio", title: "Ideas for the studio", tag: "ideas", reminder: true, notes: [
-        { time: "Monday at 9:20 PM", text: "A long table by the window." },
-        { time: "Today at 7:15 AM", text: "Warm light for evening work. Maybe two lamps instead of the ceiling light." }
+      { id: "studio", title: "Gift ideas for mom", tag: "ideas", reminder: true, notes: [
+        { time: "Monday at 9:20 PM", text: "She mentioned a vegetarian cookbook." },
+        { time: "Today at 7:15 AM", text: "Check the bookstore for the cookbook." }
       ] },
-      { id: "books", title: "Books to come back to", tag: "reading", notes: [
-        { time: "Sunday at 10:02 PM", text: "Read a few pages after dinner instead of scrolling." },
-        { time: "Yesterday at 9:48 PM", text: "Keep a line worth reading twice." }
+      { id: "books", title: "Book club picks", tag: "reading", notes: [
+        { time: "Sunday at 10:02 PM", text: "Alex suggested The Thursday Murder Club." },
+        { time: "Yesterday at 9:48 PM", text: "Check for a library copy." }
       ] },
-      { id: "bag", title: "Weekend bag", tag: null, checklist: true, notes: [
-        { time: "Friday at 6:30 PM", text: "Notebook", done: false },
-        { time: "Friday at 6:30 PM", text: "Water bottle", done: true },
-        { time: "Friday at 6:31 PM", text: "Light jacket", done: false }
+      { id: "bag", title: "Grocery list", tag: null, checklist: true, notes: [
+        { time: "Friday at 6:30 PM", text: "Eggs", done: false },
+        { time: "Friday at 6:30 PM", text: "Milk", done: true },
+        { time: "Friday at 6:31 PM", text: "Dish soap", done: false }
       ] }
     ];
     const state = { scope: "all", query: "", selected: "morning" };
